@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.log
+secrets.plain.yaml
+config.yaml
+*.agekey
+.DS_Store
+Thumbs.db

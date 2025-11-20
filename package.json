@@ -1,0 +1,19 @@
+{
+  "name": "lab10",
+  "version": "1.0.0",
+  "description": "Simple secrets demo app: env, config file (optionally sops-decrypted), and HashiCorp Vault",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "start:verbose": "NODE_DEBUG=app* node index.js",
+    "lint": "echo 'no linter configured'",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "js-yaml": "^4.1.0",
+    "node-vault": "^0.10.2"
+  },
+  "private": true
+}

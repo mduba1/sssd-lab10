@@ -1,0 +1,7 @@
+creation_rules:
+  - path_regex: .*config.yaml$
+    key_groups:
+      - age:
+          - "age1mc93smnl6kv6hyk0ykq867ngxvupky3a95a9mnxu7tzgcdrq44ss8tlm9r"
+
+
